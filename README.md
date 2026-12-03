@@ -1,12 +1,5 @@
 # Python Programming Assignment 5 – B.Tech
 
-File and directory operations. Each of the 50 exercises runs from the terminal with Python 3.9 or newer. No extra packages are required.
-
-```sh
-python Q01.py
-```
-
-The demos create their own sample inputs. To read your own UTF-8 file, try `python Q02.py "my_log.txt"`. Q40 accepts two input paths. Q46 and Q47 accept a path. Exercises that save results use the local `assignment_output/` folder. Q43, Q44, Q49, and Q50 use temporary files for rename or delete operations.
 
 | Question | File | Exercise |
 | --- | --- | --- |
